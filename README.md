@@ -25,10 +25,11 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] Computer Ecosystems
     - MIT Missing Semester
 - [ ] Computer Architecture (teachyourselfcs)
+- [ ] Systems Programming
+    - C++
 - [ ] Operating Systems (teachyourselfcs)
     - https://teachyourselfcs.com/#operating-systems
     - The C Programming Language
-    - C++
 - [ ] Computer Networking (teachyourselfcs)
 - [ ] Databases (teachyourselfcs)
 - [ ] Languages and Compilers (teachyourselfcs)
