@@ -231,8 +231,9 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] Intro English Literature
 - [ ] Creative Writing
 - [ ] Writing Science Fiction and Fantasy
+    - sando
+    - Write SF
 - [ ] Magic Systems
-- [ ] Write SF
 - [ ] Writing Poetry
 
 ## Labs and Personal Projects Parking Lot
