@@ -1,7 +1,11 @@
 # CS Review Monorepo
 Monorepo for CS review and learning 
 
-This is an iteration upon [my initial personal curriculum](https://github.com/MasqueradeOfSilence/personal-curriculum), trimmed slightly to be more manageable. Still heavily based on [teachyourselfcs](https://teachyourselfcs.com/) despite already having a CS degree, as it's a good collection of materials. I am just so tired of constantly being told "you can skip x, you don't need y". Well, no one can stop me from not-skipping now.
+This is an iteration upon [my initial personal curriculum](https://github.com/MasqueradeOfSilence/personal-curriculum), trimmed slightly to be more manageable. Still heavily based on [teachyourselfcs](https://teachyourselfcs.com/) despite already having a CS degree, as it's a good collection of materials. I am just so tired of constantly being told "you can skip x, you don't need y". Well, no one can stop me from not-skipping now. 
+
+no, no rational person would even attempt this material. unfortunately:
+
+![I am crazy](succeed_because_crazy.jpg)
 
 #### Hand Coding Policy
 Other than the AI course (obviously), LLMs are only allowed to parse difficult papers/equations and plan. 
@@ -43,12 +47,15 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
     - deeplearning.ai
 - [ ] Mobile App Development
 - [ ] Cloud Computing
+- [ ] Technical Documentation Engineering
 
-### Electives: Bonus
+### Electives: Round 2 (Choice)
 - [ ] Computer Vision
 - [ ] Video Streaming 
 - [ ] Mainframe Programming
 - [ ] Bioinformatics/Paleoinformatics
+    - do the `PALEO` list from `personal-curriculum`
+    - UCSD specialization on Coursera
 
 ### Math and Physics
 - [ ] Math Foundations
@@ -103,7 +110,8 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
     - 2D and 3D
     - vex for houdini
 - [ ] Rigging
-#### Game Music
+#### Game Music and Writing
+- [ ] Game Writing
 - [ ] Basic Music Theory
 - [ ] SFX
 - [ ] Music Composition 
@@ -139,10 +147,41 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 ## Information Technology and Cybersecurity
 
 ### Core Computers
+- [ ] Computer Applications
+- [ ] PC Building
+- [ ] Computer Repair
+- [ ] Mac Support
+- [ ] Intro to IT
+    - google IT (done)
+    - CompTIA Tech+ (wip)
+    - CompTIA A+
+- [ ] Intro to Networks (Net+)
+    - do before CS version ideally
+- [ ] Intro to Security (Sec+)
 
 ### Cybersecurity
+- [ ] Computer Security (Programming side)
+    - Black Hat Python
+    - find a book similar to CS 465
+- [ ] Systems and Security
+    - Linux basics for hackers
+    - hands-on: flipper, lockpicking, etc.
+- [ ] Cyber Security and Pentesting
+    - TCM security "so you want to be a hacker"
+    - include my book
+- [ ] Cryptography
+- [ ] Malware Reverse Engineering
+    - must be done with all CS systems courses
+- [ ] CCNA
+- [ ] ICS Security
 
 ## Writing
+- [ ] Intro English Literature
+- [ ] Creative Writing
+- [ ] Writing Science Fiction and Fantasy
+- [ ] Magic Systems
+- [ ] Write SF
+- [ ] Writing Poetry
 
 ## Labs and Personal Projects Parking Lot
 - [ ] Foam Fraction Flow Fluid Simulator
@@ -158,3 +197,11 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 ## Activities
 - [ ] Coding Challenges
 - [ ] Math Sprints
+- [ ] Daily TryHackMe and get the certifications as you go
+- [X] PC Build and regular upgrades
+- [ ] Homelab++
+    - pihole
+    - mini PCs
+    - networking (TBD)
+    - flipper
+    - arch linux 
