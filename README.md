@@ -63,6 +63,8 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] Math Foundations
 - [ ] Calculus 
     - Susan Rigetti linked resources
+- [ ] Mathematical Proofs / Logic
+    - see `personal-curriculum`
 - [ ] Linear Algebra
 - [ ] Differential Equations
 - [ ] Statistics and Probability
@@ -79,6 +81,7 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] 3D Computer Graphics
 - [ ] Scripting for Animation
     - carnival ride project
+    - Zurbigg
 - [ ] Shader Programming
 - [ ] Graphic Design 
     - in the coding list because it's a pre-req for UI/UX
@@ -89,29 +92,60 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] Technical Art and Game Math
     - ben cloward
     - math for games ebooks
+    - USD
 - [ ] Physics Simulation
+- [ ] VR Programming
+- [ ] GPU Programming
 
 #### 2D Art Core
+##### Fundamentals
 - [X] Introduction to Drawing
     - monika's beginners, simply drawing, 50 things to draw
 - [ ] Drawing II
+    - Fundamentals of Art video
     - Drawabox
     - CtrlPaint Unplugged
+    - Right Side of Brain
+- [ ] Perspective Drawing
+- [ ] Color and Light
 - [ ] Digital Painting
     - CtrlPaint: the rest
     - Digital painting in Photoshop book
-- [ ] Figure Drawing
+- [ ] Figure Drawing I
     - Proko
-- [ ]
+    - FORCE
+- [ ] Animal Drawing
+- [ ] Intro 2D Animation
+- [ ] Figure Drawing II
+    - Kim life drawing
+    - advanced resources from figure drawing
+- [ ] Character Design
+- [ ] Environment Art
+
+##### Electives
+- [ ] Anthro Drawing
+- [ ] Manga Art
+- [ ] Paleoart
+- [ ] Game Art
+- [ ] Pixel Art
+- [ ] After Effects
+- [ ] OPTIONAL capstone: Marc Brunet's Art School
 
 #### 3D Art Core
 - [ ] Intro 3D Graphics: Maya, Houdini, and Blender
 - [ ] Intro 3D Animation Pipeline: Pixar in a Box
 - [ ] Intermediate 3D Graphics
-- [ ] VFX
+- [ ] Lighting for 3D Graphics
+- [ ] 3D Texturing
+- [ ] 3D Rendering (Renderman)
+- [ ] 3D Visual Effects
     - 2D and 3D
     - vex for houdini
 - [ ] Rigging
+- [ ] Digital Sculpting
+    - nomad for iPad
+    - choose desktop tool
+- [ ] Voxel Art
 #### Game Music and Writing
 - [ ] Game Writing
 - [ ] Basic Music Theory
@@ -129,6 +163,7 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] PLC Programming 3
 - [ ] PLC Programming 4
 - [ ] PLC Programming 5
+- [ ] Intro Matlab
 - [ ] Intro to Mechanical Engineering
     -  An Intro to ME book
 - [ ] Intro Embedded Systems 
@@ -145,6 +180,17 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] Full Send Option if you finish Robotics: Finish OSEE and Open-Source Mechanical Engineering degrees
 
 #### Theme Park Design and Engineering
+- [X] Intro Theme Park Design
+    - udemy
+- [X] Intro Roller Coaster Design
+    - coaster101 book
+- [ ] Intro NoLimits
+- [ ] Theme Park Design Lab
+    - imagineering in a box
+- [ ] Advanced Theme Park Design
+    - David Younger
+- [ ] TPED Capstone
+    - build one...in VR
 
 ## Information Technology and Cybersecurity
 
