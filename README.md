@@ -1,11 +1,32 @@
 # CS Review Monorepo
 Monorepo for CS review and learning 
 
-This is an iteration upon [my initial personal curriculum](https://github.com/MasqueradeOfSilence/personal-curriculum), trimmed slightly to be more manageable. 
+This is an iteration upon [my initial personal curriculum](https://github.com/MasqueradeOfSilence/personal-curriculum), trimmed slightly to be more manageable. Still heavily based on [teachyourselfcs](https://teachyourselfcs.com/) despite already having a CS degree, as it's a good collection of materials. I am just so tired of constantly being told "you can skip x, you don't need y". Well, no one can stop me from not-skipping now.
+
+#### Daily Routine: 
+(To be added)
 
 ## Computer Science
 
 ### Core Coursework
+- [ ] Foundations of Computer Science (teachyourselfcs)
+    - SICP
+    - Fluent Python
+- [ ] Data Structures and Algorithms (teachyourselfcs)
+    - The Algorithm Design Manual
+- [ ] Discrete Mathematics (teachyourselfcs)
+    - Introduction to Discrete Mathematics for Computer Science Specialization (Coursera)
+- [ ] Computer Ecosystems
+    - MIT Missing Semester
+- [ ] Computer Architecture (teachyourselfcs)
+- [ ] Operating Systems (teachyourselfcs)
+    - https://teachyourselfcs.com/#operating-systems
+    - The C Programming Language
+- [ ] Computer Networking (teachyourselfcs)
+- [ ] Databases (teachyourselfcs)
+- [ ] Languages and Compilers (teachyourselfcs)
+- [ ] Distributed Systems (teachyourselfcs)
+- [ ] Computational Theory (teachyourselfcs)
 
 ### Electives
 
@@ -14,10 +35,22 @@ This is an iteration upon [my initial personal curriculum](https://github.com/Ma
 ### Graphics, Games, & Animation Emphasis
 #### 2D Art Core
 #### 3D Art Core
+#### Game Music
 ### Electromechanical Engineering Emphasis
 
-### Information Technology and Cybersecurity
+#### Theme Park Design and Engineering
+
+## Information Technology and Cybersecurity
+
+## Writing
 
 ## Labs and Personal Projects
+- [ ] Foam Fraction Flow Fluid Simulator
+- [ ] Personal Website: MasqueradeOfTheNight
+- [ ] Messenger Tracker
 - [ ] GIS Lab with Corn Maze project
+- [ ] osdev (reference osdev wiki)
 
+## Activities
+- [ ] Coding Challenges
+- [ ] Math Sprints
