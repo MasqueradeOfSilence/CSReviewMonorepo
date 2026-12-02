@@ -8,6 +8,9 @@ This is an iteration upon [my initial personal curriculum](https://github.com/Ma
 ### Core Coursework
 
 ### Electives
+
+### Math and Physics
+
 ### Graphics, Games, & Animation Emphasis
 #### 2D Art Core
 #### 3D Art Core
@@ -16,5 +19,5 @@ This is an iteration upon [my initial personal curriculum](https://github.com/Ma
 ### Information Technology and Cybersecurity
 
 ## Labs and Personal Projects
-[ ] GIS Lab with Corn Maze project
+- [ ] GIS Lab with Corn Maze project
 
