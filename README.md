@@ -40,8 +40,9 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] Web Design
 - [ ] Full-Stack Web Development
 - [ ] Software Engineering
-    - [ ] maybe this: https://www.coursera.org/specializations/software-design-architecture
+    - maybe this: https://www.coursera.org/specializations/software-design-architecture
     - and QA
+    - clean code
 - [ ] AI
     - foundational AI
     - foundational ML
