@@ -239,7 +239,7 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 ## Labs and Personal Projects Parking Lot
 - [ ] Foam Fraction Flow Fluid Simulator
 - [ ] Personal Website: MasqueradeOfTheNight
-- [ ] Messenger Tracker
+- [ ] Friend Messenger 
 - [ ] Weather Wish
 - [ ] GIS Lab with Corn Maze project
 - [ ] quantum computing lab
