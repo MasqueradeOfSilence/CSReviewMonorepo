@@ -28,6 +28,7 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] Operating Systems (teachyourselfcs)
     - https://teachyourselfcs.com/#operating-systems
     - The C Programming Language
+    - C++
 - [ ] Computer Networking (teachyourselfcs)
 - [ ] Databases (teachyourselfcs)
 - [ ] Languages and Compilers (teachyourselfcs)
