@@ -238,7 +238,8 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] Writing Science Fiction and Fantasy
     - sando
     - Write SF
-- [ ] Magic Systems
+    - Magic Systems
+    - worldbuilding
 - [ ] Writing Poetry
 
 ## Labs and Personal Projects Parking Lot
@@ -249,6 +250,7 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] GIS Lab with Corn Maze project
 - [ ] quantum computing lab
 - [ ] voice interfaces lab
+- [ ] writing and worldbuilding software project
 - [ ] osdev (reference osdev wiki)
 - [ ] fortune quest (mobile game)
 
