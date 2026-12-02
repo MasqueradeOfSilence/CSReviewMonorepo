@@ -85,6 +85,8 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
     - carnival ride project
     - Zurbigg
 - [ ] Shader Programming
+    - tutsplus shaders (done)
+    - houdini shaders
 - [ ] Graphic Design 
     - in the coding list because it's a pre-req for UI/UX
 - [ ] UI and UX
