@@ -34,7 +34,7 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] Databases (teachyourselfcs)
 - [ ] Languages and Compilers (teachyourselfcs)
 - [ ] Distributed Systems (teachyourselfcs)
-- [ ] Computational Theory (teachyourselfcs)
+- [ ] Computational Theory
 
 ### Electives: Core
 - [ ] Web Design
