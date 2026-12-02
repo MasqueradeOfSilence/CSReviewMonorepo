@@ -129,6 +129,7 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] Paleoart
 - [ ] Game Art
 - [ ] Pixel Art
+- [ ] Intro Photo
 - [ ] After Effects
 - [ ] OPTIONAL capstone: Marc Brunet's Art School
 
