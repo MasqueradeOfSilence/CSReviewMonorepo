@@ -255,6 +255,8 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] writing and worldbuilding software project
 - [ ] osdev (reference osdev wiki)
 - [ ] fortune quest (mobile game)
+- [ ] novels
+- [ ] webcomix
 
 ## Activities
 - [ ] Coding Challenges
