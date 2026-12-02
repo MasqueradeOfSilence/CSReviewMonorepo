@@ -52,6 +52,7 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] Technical Documentation Engineering
 
 ### Electives: Round 2 (Choice)
+- [ ] GIS
 - [ ] Computer Vision
 - [ ] Video Streaming 
 - [ ] Mainframe Programming
