@@ -210,6 +210,10 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] Intro to Networks (Net+)
     - do before CS version ideally
 - [ ] Intro to Security (Sec+)
+- [ ] Systems Administration 
+    - homelab 
+    - powershell in a month of lunches
+    - tbd
 
 ### Cybersecurity
 - [ ] Computer Security (Programming side)
