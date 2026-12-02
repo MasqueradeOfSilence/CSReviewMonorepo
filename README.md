@@ -28,7 +28,7 @@ This is an iteration upon [my initial personal curriculum](https://github.com/Ma
 - [ ] Distributed Systems (teachyourselfcs)
 - [ ] Computational Theory (teachyourselfcs)
 
-### Electives
+### Electives: Core
 - [ ] Web Design
 - [ ] Full-Stack Web Development
 - [ ] Software Engineering
@@ -39,9 +39,25 @@ This is an iteration upon [my initial personal curriculum](https://github.com/Ma
     - foundational ML
     - fastAI
     - deeplearning.ai
+- [ ] Mobile App Development
 - [ ] Cloud Computing
 
+### Electives: Bonus
+- [ ] Computer Vision
+- [ ] Video Streaming 
+- [ ] Mainframe Programming
+- [ ] Bioinformatics/Paleoinformatics
+
 ### Math and Physics
+- [ ] Math Foundations
+- [ ] Calculus 
+    - Susan Rigetti linked resources
+- [ ] Linear Algebra
+- [ ] Differential Equations
+- [ ] Newtonian Mechanics
+    - Serway/Jewett w/Modern Physics
+- [ ] Waves and Optics
+- [ ] Electricity and Magnetism
 
 ### Graphics, Games, & Animation Emphasis
 #### 2D Art Core
@@ -64,7 +80,10 @@ This is an iteration upon [my initial personal curriculum](https://github.com/Ma
 - [ ] Personal Website: MasqueradeOfTheNight
 - [ ] Messenger Tracker
 - [ ] GIS Lab with Corn Maze project
+- [ ] quantum computing lab
+- [ ] voice interfaces lab
 - [ ] osdev (reference osdev wiki)
+- [ ] fortune quest (mobile game)
 
 ## Activities
 - [ ] Coding Challenges
