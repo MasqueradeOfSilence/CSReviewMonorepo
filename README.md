@@ -188,6 +188,8 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] Intro NoLimits
 - [ ] Theme Park Design Lab
     - imagineering in a box
+- [ ] Zoo Biology and Management 
+    - by Paul A Rees
 - [ ] Advanced Theme Park Design
     - David Younger
 - [ ] TPED Capstone
