@@ -29,6 +29,17 @@ This is an iteration upon [my initial personal curriculum](https://github.com/Ma
 - [ ] Computational Theory (teachyourselfcs)
 
 ### Electives
+- [ ] Web Design
+- [ ] Full-Stack Web Development
+- [ ] Software Engineering
+    - [ ] maybe this: https://www.coursera.org/specializations/software-design-architecture
+    - and QA
+- [ ] AI
+    - foundational AI
+    - foundational ML
+    - fastAI
+    - deeplearning.ai
+- [ ] Cloud Computing
 
 ### Math and Physics
 
@@ -41,6 +52,10 @@ This is an iteration upon [my initial personal curriculum](https://github.com/Ma
 #### Theme Park Design and Engineering
 
 ## Information Technology and Cybersecurity
+
+### Core Computers
+
+### Cybersecurity
 
 ## Writing
 
