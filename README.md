@@ -30,6 +30,7 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
     - Introduction to Discrete Mathematics for Computer Science Specialization (Coursera)
 - [ ] Computer Ecosystems
     - MIT Missing Semester
+    - regex
 - [ ] Computer Architecture (teachyourselfcs)
 - [ ] Systems Programming
     - C++
