@@ -13,6 +13,12 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 #### Daily Routine: 
 (To be added)
 
+
+#### LC/System Design
+- I will warm up with easy CodeWars problems. 
+- LC problems can be done after each course or project, especially once I've finished the DSA module. 
+- They can also optionally be done on Saturdays that have 2+ coding hours.
+
 ## Computer Science
 ### Core Coursework
 - [ ] Foundations of Computer Science (teachyourselfcs)
