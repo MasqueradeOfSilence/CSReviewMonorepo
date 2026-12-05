@@ -1,3 +1,3 @@
 # 001: CS Foundations
 
-Current bookmark: https://sarabander.github.io/sicp/html/Chapter-1.xhtml#Chapter-1
+Current bookmark: https://sarabander.github.io/sicp/html/1_002e1.xhtml#g_t1_002e1
