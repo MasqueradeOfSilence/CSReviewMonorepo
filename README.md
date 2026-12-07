@@ -261,7 +261,7 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] voice interfaces lab
 - [ ] writing and worldbuilding software project
 - [ ] osdev (reference osdev wiki)
-- [ ] fortune quest (mobile game)
+- [ ] [fortune quest (mobile game)](https://github.com/MasqueradeOfSilence/fortune-quest)
 - [ ] novels
 - [ ] webcomix
 
