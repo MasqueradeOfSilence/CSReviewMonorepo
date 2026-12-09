@@ -81,6 +81,7 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
     - Serway/Jewett w/Modern Physics
 - [ ] Waves and Optics
 - [ ] Electricity and Magnetism
+- [ ] OPTIONAL: Full math and/or physics (Susan Rigetti)
 
 ### Graphics, Games, & Animation Emphasis
 #### Graphics and Games Programming 
@@ -104,6 +105,7 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
     - ben cloward
     - math for games ebooks
     - USD
+- [ ] Game Engine Dev
 - [ ] Physics Simulation
 - [ ] VR Programming
 - [ ] GPU Programming
@@ -142,6 +144,7 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] Intro Photo
 - [ ] After Effects
 - [ ] OPTIONAL capstone: Marc Brunet's Art School
+- [ ] OPTIONAL capstone: all in for artists
 
 #### 3D Art Core
 - [ ] Intro 3D Graphics: Maya, Houdini, and Blender
@@ -264,6 +267,9 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] [fortune quest (mobile game)](https://github.com/MasqueradeOfSilence/fortune-quest)
 - [ ] novels
 - [ ] webcomix
+- [ ] latex lab
+- [ ] dsa lab (ongoing)
+- [ ] system design lab (ongoing)
 
 ## Activities
 - [ ] Coding Challenges
