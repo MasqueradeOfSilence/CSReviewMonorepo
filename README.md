@@ -109,6 +109,7 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] Physics Simulation
 - [ ] VR Programming
 - [ ] GPU Programming
+- [ ] Real-Time Rendering
 
 #### 2D Art Core
 ##### Fundamentals
@@ -118,7 +119,9 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
     - Fundamentals of Art video
     - Drawabox
     - CtrlPaint Unplugged
+- [ ] Drawing III
     - Right Side of Brain
+    - other books
 - [ ] Perspective Drawing
 - [ ] Color and Light
 - [ ] Digital Painting
@@ -173,6 +176,7 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 ### Electromechanical Engineering Emphasis
 - [ ] Intro to ECE 
     - Arduino
+    - Electronics for Dummies
 - [X] PLC Programming 1
 - [ ] PLC Programming 2
 - [ ] PLC Programming 3
