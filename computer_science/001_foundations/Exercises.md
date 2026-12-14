@@ -16,3 +16,5 @@ Below is a sequence of expressions. What is the result printed by the interprete
 `(/ 6 2)`: 3
 
 `(+ (* 2 4) (- 4 6))`: 6
+
+`(define a 3)`: a = 3 
