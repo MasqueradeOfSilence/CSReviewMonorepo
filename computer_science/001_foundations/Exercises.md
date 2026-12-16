@@ -24,3 +24,5 @@ Below is a sequence of expressions. What is the result printed by the interprete
 `(define b (+ a 1))`: b = 4
 
 `(+ a b (* a b))` = `(+ a b (12))` = 12 + 3 + 4 = 19
+
+`(= a b)`: False
