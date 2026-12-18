@@ -26,3 +26,10 @@ Below is a sequence of expressions. What is the result printed by the interprete
 `(+ a b (* a b))` = `(+ a b (12))` = 12 + 3 + 4 = 19
 
 `(= a b)`: False
+
+```
+(if (and (> b a) (< b (* a b)))
+    b
+    a)
+```
+Answer:
