@@ -32,4 +32,4 @@ Below is a sequence of expressions. What is the result printed by the interprete
     b
     a)
 ```
-Answer:
+Answer: 4, because b is true (it's an if-else)
