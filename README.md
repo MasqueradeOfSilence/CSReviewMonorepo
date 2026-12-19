@@ -166,9 +166,9 @@ Other than the AI course (obviously), LLMs are only allowed to parse difficult p
 - [ ] Voxel Art
 #### Game Music and Writing
 - [ ] Game Writing
-- [ ] Basic Music Theory
+- [ ] Basic Music Theory (potentially: musictheory.net?)
 - [ ] SFX
-- [ ] Music Composition 
+- [ ] Music Composition (look at https://composercode.com/course/) 
 ##### Applied
 - [ ] Vocal
 - [ ] Instrument
