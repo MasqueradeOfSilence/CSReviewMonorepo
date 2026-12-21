@@ -52,3 +52,8 @@ Answer: 16
 ```
 
 Answer: (4 * 4) = 16
+
+##### Exercise 1.2
+
+Translate the following expression into prefix form: 
+
