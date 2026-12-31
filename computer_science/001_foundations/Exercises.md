@@ -78,4 +78,4 @@ Define a procedure that takes three numbers as arguments and returns the sum of 
             ((and (> b a) (> c a))
                   (+ (* b b) (* c c)))))
 ```
-I think this is mostly correct, but need to evaluate the equals cases.
+Equals cases: "Larger" is not defined for equality, but something should be done
