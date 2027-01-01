@@ -71,11 +71,12 @@ Define a procedure that takes three numbers as arguments and returns the sum of 
 
 ```
 (define (sqsum a b c)
-      (cond ((and (> a c) (> b c))
+      (cond 
+            ((and (>= a c) (>= b c))
                   (+ (* a a) (* b b)))
-            ((and (> a b) (> c b))
+            ((and (>= a b) (>= c b))
                   (+ (* a a) (* c c)))
-            ((and (> b a) (> c a))
+            ((and (>= b a) (>= c a))
                   (+ (* b b) (* c c)))))
 ```
-Equals cases: "Larger" is not defined for equality, but something should be done
+
