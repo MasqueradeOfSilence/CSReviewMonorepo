@@ -79,4 +79,5 @@ Define a procedure that takes three numbers as arguments and returns the sum of 
             ((and (>= b a) (>= c a))
                   (+ (* b b) (* c c)))))
 ```
+##### Exercise 1.4
 
